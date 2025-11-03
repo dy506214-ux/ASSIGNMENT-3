@@ -1,0 +1,39 @@
+What is a Pointer in C?
+
+A pointer is a special variable that stores the memory address of another variable.
+
+Instead of storing a value directly (like an int or char), a pointer points to (or refers to) the location where that value is stored in memory.
+Example Concept
+
+Syntax to Declare a Pointer
+data_type *pointer_name;
+Here:
+
+data_type → type of variable the pointer will point to (like int, float, etc.)
+
+* → indicates that it is a pointer variable
+
+pointer_name → name of the pointer variable
+
+Example Code: Pointer Initialization in C
+#include <stdio.h>
+
+int main() {
+    int a = 10;       // normal integer variable
+    int *p;           // declaration of pointer to int
+
+    p = &a;           // pointer initialized with address of a
+
+    printf("Value of a: %d\n", a);
+    printf("Address of a: %p\n", &a);
+    printf("Pointer p stores address: %p\n", p);
+    printf("Value pointed by p: %d\n", *p);  // dereferencing pointer
+
+    return 0;
+}
+Program Output (Example)
+Value of a: 10
+Address of a: 0x7ffde7c7b8bc
+Pointer p stores address: 0x7ffde7c7b8bc
+Value pointed by p: 10
+
